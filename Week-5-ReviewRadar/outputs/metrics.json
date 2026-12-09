@@ -1,0 +1,63 @@
+{
+  "model_id": "distilbert-base-multilingual-cased",
+  "internal_test": [
+    {
+      "model": "TF-IDF + LR (baseline)",
+      "accuracy": 0.6689,
+      "macro_f1": 0.6714
+    },
+    {
+      "model": "DistilmBERT (fine-tuned)",
+      "accuracy": 0.6754,
+      "macro_f1": 0.6777
+    }
+  ],
+  "internal_per_language": [
+    {
+      "language": "en",
+      "n": 2700,
+      "baseline_macro_f1": 0.6911,
+      "transformer_macro_f1": 0.7161
+    },
+    {
+      "language": "ru",
+      "n": 2849,
+      "baseline_macro_f1": 0.6425,
+      "transformer_macro_f1": 0.6328
+    }
+  ],
+  "internal_macro_f1_diff": 0.006299999999999972,
+  "internal_ci95": [
+    -0.0068364087798184784,
+    0.020052904200554618
+  ],
+  "internal_verdict": "NOT CLEARLY BETTER (95% CI includes 0)",
+  "external_ecommerce_test": [
+    {
+      "model": "External test: baseline",
+      "accuracy": 0.7374,
+      "macro_f1": 0.6649
+    },
+    {
+      "model": "External test: DistilmBERT",
+      "accuracy": 0.7211,
+      "macro_f1": 0.6431
+    }
+  ],
+  "external_macro_f1_diff": -0.02180000000000004,
+  "external_ci95": [
+    -0.035765859183501086,
+    -0.005656502550089329
+  ],
+  "external_verdict": "NOT CLEARLY BETTER ON EXTERNAL DATA (95% CI includes 0)",
+  "sizes": {
+    "train": 25890,
+    "val": 5548,
+    "test": 5549,
+    "external": 4779
+  },
+  "epochs": 5,
+  "lr": 2e-05,
+  "max_len": 128,
+  "seed": 42
+}

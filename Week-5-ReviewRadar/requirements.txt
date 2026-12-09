@@ -1,0 +1,7 @@
+gradio>=4.44,<5
+transformers>=4.46,<4.58
+torch
+pandas
+numpy<2
+scikit-learn
+huggingface_hub>=0.26,<1.0
