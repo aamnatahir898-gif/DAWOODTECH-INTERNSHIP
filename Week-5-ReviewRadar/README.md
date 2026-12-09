@@ -78,15 +78,7 @@ Validation macro F1 by epoch: 0.651, 0.671, 0.679, 0.677, 0.680. Validation loss
 - Latency on Colab CPU is about 60 ms per review, but Hugging Face Spaces uses a different CPU, so this needs to be measured again after deployment.
 - The model is not meant for moderation, hiring, credit or any decision about individuals.
 
-## Demo
 
-- Live app: [add Hugging Face Space link after deployment]
-- Demo video: [add link after recording]
-
-**Screenshots:**
-
-- [Single review page]
-- [Bulk CSV results page]
 
 ## How to run
 
