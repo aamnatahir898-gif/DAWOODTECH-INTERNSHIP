@@ -1,0 +1,26 @@
+{
+  "img_size": 224,
+  "batch_size": 32,
+  "num_workers": 2,
+  "phash_thresh": 4,
+  "hash_variants": 2,
+  "split_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "scratch_epochs": 30,
+  "scratch_lr": 0.001,
+  "scratch_patience": 6,
+  "tl_arch": "efficientnet_b0",
+  "tl_stage1_epochs": 4,
+  "tl_stage1_lr": 0.001,
+  "tl_stage2_epochs": 15,
+  "tl_stage2_lr": 0.0001,
+  "tl_patience": 5,
+  "label_smoothing": 0.0,
+  "weight_decay": 0.0001,
+  "target_acc_accepted": 0.999,
+  "min_threshold_samples": 20,
+  "gradcam_per_group": 20
+}

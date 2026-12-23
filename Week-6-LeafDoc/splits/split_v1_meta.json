@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "phash_threshold": 4,
+  "hash_variants": 2,
+  "target_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "total_images": 54305,
+  "total_groups": 52329,
+  "images_per_split": {
+    "train": 38013,
+    "val": 8154,
+    "test": 8138
+  },
+  "image_ratio_per_split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  }
+}

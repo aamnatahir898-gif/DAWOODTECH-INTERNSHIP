@@ -1,0 +1,13 @@
+{
+  "architecture": "convnext_tiny",
+  "preprocess": "none",
+  "stain_reference": null,
+  "temperature": 1.0340728759765625,
+  "confidence_threshold": 0.79,
+  "threshold_found": false,
+  "reliable": false,
+  "target_answered_acc": 0.9,
+  "field_gate_passed": false,
+  "calibration_data": "PlantDoc validation split",
+  "field_note": "Field gate NOT passed. Research prototype. Do not claim field reliability."
+}

@@ -1,0 +1,420 @@
+{
+  "Apple___Apple_scab": {
+    "disease": {"en": "Apple scab", "ur": "سیب کا اسکیب"},
+    "treatment": {
+      "en": "Rake up and destroy fallen leaves in autumn to reduce the source of infection. In spring, apply a protective fungicide at bud break and during wet weather, as directed on the product label.",
+      "ur": "خزاں میں گرے ہوئے پتے جمع کر کے تلف کریں تاکہ بیماری کا ذریعہ کم ہو۔ بہار میں کلیاں پھوٹنے پر اور بارش کے موسم میں لیبل کی ہدایت کے مطابق حفاظتی فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Plant scab-resistant varieties and prune trees to improve airflow and sunlight.",
+      "ur": "اسکیب کے خلاف مزاحم اقسام لگائیں، اور درختوں کی کانٹ چھانٹ کریں تاکہ ہوا اور دھوپ پہنچ سکے۔"
+    }
+  },
+  "Apple___Black_rot": {
+    "disease": {"en": "Apple black rot", "ur": "سیب کا بلیک روٹ"},
+    "treatment": {
+      "en": "Prune out dead wood and cankers, and remove mummified fruit from the tree and the ground. Apply a fungicide as directed on the label during the growing season.",
+      "ur": "خشک لکڑی اور کینکرز (زخم والی شاخیں) کاٹ دیں، اور درخت یا زمین سے سوکھے ہوئے پھل ہٹا دیں۔ بڑھوتری کے موسم میں لیبل کے مطابق فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Keep the orchard clean, remove infected plant debris, and avoid wounding the bark.",
+      "ur": "باغ صاف رکھیں، متاثرہ باقیات ہٹائیں، اور چھال کو زخمی ہونے سے بچائیں۔"
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "disease": {"en": "Cedar apple rust", "ur": "سیب کا سیڈر ایپل رسٹ"},
+    "treatment": {
+      "en": "Apply a protective fungicide at the pink bud stage and repeat as directed on the label during wet spring weather. Where possible, remove nearby juniper (cedar) hosts, because the fungus needs both plants to complete its life cycle.",
+      "ur": "گلابی کلی کے مرحلے پر حفاظتی فنگسائیڈ استعمال کریں اور گیلے موسم میں لیبل کے مطابق دہرائیں۔ ممکن ہو تو قریبی جونیپر (دیودار کی قسم) کے پودے ہٹا دیں، کیونکہ یہ فنگس دونوں پودوں پر اپنا دور مکمل کرتی ہے۔"
+    },
+    "prevention": {
+      "en": "Choose rust-resistant apple varieties and keep the orchard well ventilated.",
+      "ur": "رسٹ کے خلاف مزاحم سیب کی اقسام لگائیں اور باغ میں ہوا کی آمد برقرار رکھیں۔"
+    }
+  },
+  "Apple___healthy": {
+    "disease": {"en": "Healthy apple leaf", "ur": "صحت مند سیب کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Keep monitoring the tree regularly for early signs of scab or rust.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ اسکیب یا رسٹ کی ابتدائی علامات کے لیے درخت کی باقاعدگی سے نگرانی کرتے رہیں۔"
+    },
+    "prevention": {
+      "en": "Maintain balanced watering and fertilising, prune for airflow, and clear fallen leaves.",
+      "ur": "پانی اور کھاد متوازن رکھیں، ہوا کے لیے کانٹ چھانٹ کریں، اور گرے ہوئے پتے صاف کرتے رہیں۔"
+    }
+  },
+  "Blueberry___healthy": {
+    "disease": {"en": "Healthy blueberry leaf", "ur": "صحت مند بلیوبیری کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue routine monitoring.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ معمول کی نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Use acidic, well-drained soil with mulch, water at the root zone, and prune old canes to improve airflow.",
+      "ur": "تیزابی اور اچھی نکاسی والی مٹی استعمال کریں، ملچ کریں، جڑ کے قریب پانی دیں، اور پرانی شاخیں کاٹ کر ہوا کی آمد بہتر کریں۔"
+    }
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "disease": {"en": "Cherry powdery mildew", "ur": "چیری کی پاؤڈری ملڈیو"},
+    "treatment": {
+      "en": "At the first sign of white powdery growth, apply sulphur or a registered fungicide as directed on the label. Remove and destroy badly infected shoots.",
+      "ur": "سفید پاؤڈر جیسی تہہ کی پہلی علامت پر لیبل کے مطابق سلفر یا رجسٹرڈ فنگسائیڈ استعمال کریں۔ بری طرح متاثرہ ٹہنیاں کاٹ کر تلف کریں۔"
+    },
+    "prevention": {
+      "en": "Prune to open the canopy for airflow, avoid excess nitrogen fertiliser, and plant resistant varieties where available.",
+      "ur": "ہوا کی آمد کے لیے درخت کی کانٹ چھانٹ کریں، زیادہ نائٹروجن کھاد سے بچیں، اور دستیاب ہو تو مزاحم اقسام لگائیں۔"
+    }
+  },
+  "Cherry_(including_sour)___healthy": {
+    "disease": {"en": "Healthy cherry leaf", "ur": "صحت مند چیری کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Monitor for white powdery growth during warm, humid weather.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ گرم اور مرطوب موسم میں سفید پاؤڈری تہہ کی نگرانی کریں۔"
+    },
+    "prevention": {
+      "en": "Prune for airflow and avoid overhead watering.",
+      "ur": "ہوا کے لیے کانٹ چھانٹ کریں اور اوپر سے پانی دینے سے گریز کریں۔"
+    }
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "disease": {"en": "Gray leaf spot (maize)", "ur": "مکئی کا گرے لیف اسپاٹ"},
+    "treatment": {
+      "en": "Use a registered fungicide only when disease pressure is high, applied as directed on the label around tasselling. After harvest, remove or bury infected crop residue.",
+      "ur": "بیماری زیادہ ہو تو ہی پھول آنے کے مرحلے کے آس پاس لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔ کٹائی کے بعد متاثرہ باقیات جلا دیں یا زمین میں دبا دیں۔"
+    },
+    "prevention": {
+      "en": "Plant resistant hybrids and rotate maize with non-host crops such as soybean.",
+      "ur": "مزاحم ہائبرڈ اقسام لگائیں اور مکئی کے ساتھ سویابین جیسی غیر میزبان فصلوں کی گردش کریں۔"
+    }
+  },
+  "Corn_(maize)___Common_rust_": {
+    "disease": {"en": "Common rust (maize)", "ur": "مکئی کا عام رسٹ"},
+    "treatment": {
+      "en": "In most seasons, resistant hybrids are enough. If rust appears early and spreads quickly, apply a registered fungicide as directed on the label.",
+      "ur": "زیادہ تر موسم میں مزاحم ہائبرڈ کافی ہوتے ہیں۔ اگر رسٹ جلدی ظاہر ہو اور تیزی سے پھیلے تو لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Choose rust-resistant hybrids and monitor fields from early growth.",
+      "ur": "رسٹ کے خلاف مزاحم ہائبرڈ منتخب کریں اور شروع سے کھیت کی نگرانی کریں۔"
+    }
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "disease": {"en": "Northern leaf blight (maize)", "ur": "مکئی کا نادرن لیف بلائٹ"},
+    "treatment": {
+      "en": "If the disease reaches the upper leaves before or around tasselling, apply a registered fungicide as directed on the label. After harvest, remove infected residue.",
+      "ur": "اگر بیماری پھول آنے سے پہلے یا اس کے آس پاس اوپری پتوں تک پہنچ جائے تو لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔ کٹائی کے بعد متاثرہ باقیات ہٹا دیں۔"
+    },
+    "prevention": {
+      "en": "Plant resistant hybrids, practise crop rotation, and manage crop residue properly.",
+      "ur": "مزاحم ہائبرڈ لگائیں، فصل کی گردش اپنائیں، اور باقیات کا درست انتظام کریں۔"
+    }
+  },
+  "Corn_(maize)___healthy": {
+    "disease": {"en": "Healthy maize leaf", "ur": "صحت مند مکئی کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue regular field scouting.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ کھیت کی باقاعدہ نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Use certified seed, maintain balanced fertiliser, and rotate crops.",
+      "ur": "تصدیق شدہ بیج استعمال کریں، متوازن کھاد دیں، اور فصلوں کی گردش کریں۔"
+    }
+  },
+  "Grape___Black_rot": {
+    "disease": {"en": "Grape black rot", "ur": "انگور کا بلیک روٹ"},
+    "treatment": {
+      "en": "Remove and destroy mummified berries and infected canes. Apply a protective fungicide from bud break until berries set, as directed on the label.",
+      "ur": "سوکھے ہوئے دانے (ممی) اور متاثرہ شاخیں ہٹا کر تلف کریں۔ کلی پھوٹنے سے لے کر دانے بننے تک لیبل کے مطابق حفاظتی فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Prune for good airflow, and clear fallen leaves and fruit from the vineyard floor.",
+      "ur": "ہوا کی آمد کے لیے کانٹ چھانٹ کریں، اور تاک کے نیچے سے گرے ہوئے پتے اور پھل صاف کریں۔"
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "disease": {"en": "Grape Esca (black measles)", "ur": "انگور کی اسکا بیماری (بلیک میزلز)"},
+    "treatment": {
+      "en": "There is no reliable chemical cure once the vine is affected. Remove severely affected wood, and get advice from a local vineyard specialist on managing the vine.",
+      "ur": "ایک بار بیل متاثر ہو جائے تو اس کا کوئی قابل اعتماد کیمیائی علاج نہیں۔ شدید متاثرہ لکڑی ہٹا دیں، اور مقامی انگور کے ماہر سے بیل کے انتظام کا مشورہ لیں۔"
+    },
+    "prevention": {
+      "en": "Protect pruning wounds, avoid pruning in wet weather, and disinfect pruning tools between vines.",
+      "ur": "کانٹ چھانٹ کے زخموں کی حفاظت کریں، بارش میں کانٹ چھانٹ سے گریز کریں، اور ہر بیل کے بعد آلات جراثیم سے پاک کریں۔"
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "disease": {"en": "Grape leaf blight (Isariopsis leaf spot)", "ur": "انگور کا لیف بلائٹ (آئسیریوپسس)"},
+    "treatment": {
+      "en": "Remove and destroy infected leaves. If the disease spreads, apply a registered fungicide as directed on the label.",
+      "ur": "متاثرہ پتے ہٹا کر تلف کریں۔ بیماری پھیلنے پر لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Keep the canopy open for airflow and avoid leaving foliage wet overnight.",
+      "ur": "ہوا کی آمد کے لیے بیل کی چھتری کھلی رکھیں، اور پتوں کو رات بھر گیلا رہنے سے بچائیں۔"
+    }
+  },
+  "Grape___healthy": {
+    "disease": {"en": "Healthy grape leaf", "ur": "صحت مند انگور کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Keep monitoring the vines during the growing season.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ بڑھوتری کے موسم میں بیلوں کی نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Prune properly, maintain airflow, and keep the vineyard clean.",
+      "ur": "درست کانٹ چھانٹ کریں، ہوا کی آمد برقرار رکھیں، اور باغ صاف رکھیں۔"
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "disease": {"en": "Citrus greening (Huanglongbing)", "ur": "لیموں کا گرین کیرنگ (ہوانگ لونگ بنگ)"},
+    "treatment": {
+      "en": "An infected tree cannot be cured. To protect healthy trees, remove and destroy infected trees. Control the Asian citrus psyllid, which spreads the disease, with an insecticide labelled for it, as directed on the label. Report suspected cases to the local plant protection department.",
+      "ur": "متاثرہ درخت کا کوئی علاج نہیں۔ صحت مند درختوں کی حفاظت کے لیے متاثرہ درخت ہٹا کر تلف کریں۔ بیماری پھیلانے والے ایشیائی سٹرس سائلڈ کیڑے کو لیبل کے مطابق کیڑے مار دوا سے کنٹرول کریں۔ شک ہونے پر مقامی محکمہ تحفظ نباتات کو اطلاع دیں۔"
+    },
+    "prevention": {
+      "en": "Buy certified disease-free nursery plants, monitor trees regularly, and control psyllid populations early.",
+      "ur": "تصدیق شدہ بیماری سے پاک نرسری پودے خریدیں، درختوں کی باقاعدہ نگرانی کریں، اور سائلڈ کی آبادی ابتدا میں ہی کنٹرول کریں۔"
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "disease": {"en": "Peach bacterial spot", "ur": "آڑو کا بیکٹیریل اسپاٹ"},
+    "treatment": {
+      "en": "Apply a copper-based bactericide as directed on the label, starting at leaf fall or early in the season. In dry weather, prune out severely affected branches.",
+      "ur": "پتے گرنے کے وقت یا موسم کے شروع میں لیبل کے مطابق کاپر بیکٹیریسائیڈ استعمال کریں۔ خشک موسم میں شدید متاثرہ شاخیں کاٹ دیں۔"
+    },
+    "prevention": {
+      "en": "Plant tolerant varieties, avoid excess nitrogen, and use windbreaks to reduce wind-driven spread.",
+      "ur": "برداشت کرنے والی اقسام لگائیں، زیادہ نائٹروجن سے بچیں، اور ہوا سے پھیلاؤ کم کرنے کے لیے ونڈ بریک لگائیں۔"
+    }
+  },
+  "Peach___healthy": {
+    "disease": {"en": "Healthy peach leaf", "ur": "صحت مند آڑو کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue monitoring leaves and fruit for spots.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ پتوں اور پھلوں پر دھبوں کی نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Prune for airflow, keep the orchard floor clean, and use balanced fertilisation.",
+      "ur": "ہوا کے لیے کانٹ چھانٹ کریں، باغ صاف رکھیں، اور متوازن کھاد دیں۔"
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "disease": {"en": "Bell pepper bacterial spot", "ur": "شملہ مرچ کا بیکٹیریل اسپاٹ"},
+    "treatment": {
+      "en": "Apply a copper-based bactericide as directed on the label, especially during wet weather. Remove and destroy severely infected plants.",
+      "ur": "خاص طور پر گیلے موسم میں لیبل کے مطابق کاپر بیکٹیریسائیڈ استعمال کریں۔ شدید متاثرہ پودے ہٹا کر تلف کریں۔"
+    },
+    "prevention": {
+      "en": "Use certified disease-free seed or transplants, avoid overhead irrigation, and rotate crops for at least two years.",
+      "ur": "تصدیق شدہ بیماری سے پاک بیج یا پنیری استعمال کریں، اوپر سے آبپاشی سے گریز کریں، اور کم از کم دو سال فصل کی گردش کریں۔"
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "disease": {"en": "Healthy bell pepper leaf", "ur": "صحت مند شملہ مرچ کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Monitor leaves for spots during wet weather.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ گیلے موسم میں پتوں پر دھبوں کی نگرانی کریں۔"
+    },
+    "prevention": {
+      "en": "Water at the base, space plants for airflow, and use clean seed or transplants.",
+      "ur": "جڑ کے قریب پانی دیں، ہوا کے لیے پودوں میں فاصلہ رکھیں، اور صاف بیج یا پنیری استعمال کریں۔"
+    }
+  },
+  "Potato___Early_blight": {
+    "disease": {"en": "Potato early blight", "ur": "آلو کا ابتدائی جھلساؤ"},
+    "treatment": {
+      "en": "Remove heavily affected lower leaves. When the first spots appear, apply a registered fungicide, such as a copper-based or mancozeb product, as directed on the label.",
+      "ur": "بری طرح متاثرہ نچلے پتے ہٹا دیں۔ پہلا دھبہ نظر آنے پر لیبل کے مطابق رجسٹرڈ فنگسائیڈ (جیسے کاپر یا مینکوزیب) استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Use certified seed potatoes, keep plants healthy with balanced nutrition, and rotate crops.",
+      "ur": "تصدیق شدہ بیج آلو استعمال کریں، متوازن غذائیت سے پودوں کو صحت مند رکھیں، اور فصل کی گردش کریں۔"
+    }
+  },
+  "Potato___Late_blight": {
+    "disease": {"en": "Potato late blight", "ur": "آلو کا لیٹ بلائٹ"},
+    "treatment": {
+      "en": "Remove and destroy infected plants, and do not add them to compost. When blight is present in the area, apply a protective fungicide as directed on the label, and repeat during wet weather. Harvest only after the foliage has died and dried.",
+      "ur": "متاثرہ پودے اکھاڑ کر تلف کریں اور انہیں کھاد کے گڑھے میں نہ ڈالیں۔ علاقے میں بیماری ہو تو لیبل کے مطابق حفاظتی فنگسائیڈ استعمال کریں اور گیلے موسم میں دہرائیں۔ پتے مکمل سوکھنے کے بعد ہی کٹائی کریں۔"
+    },
+    "prevention": {
+      "en": "Plant certified, resistant seed, keep foliage dry, and destroy cull piles and volunteer plants.",
+      "ur": "تصدیق شدہ اور مزاحم بیج لگائیں، پتوں کو خشک رکھیں، اور خراب آلو کے ڈھیر اور خودرو پودے تلف کریں۔"
+    }
+  },
+  "Potato___healthy": {
+    "disease": {"en": "Healthy potato leaf", "ur": "صحت مند آلو کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. During wet weather, watch for early signs of blight.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ گیلے موسم میں بلائٹ کی ابتدائی علامات کی نگرانی کریں۔"
+    },
+    "prevention": {
+      "en": "Use certified seed, rotate crops, and avoid overwatering.",
+      "ur": "تصدیق شدہ بیج استعمال کریں، فصل کی گردش کریں، اور زیادہ پانی دینے سے بچیں۔"
+    }
+  },
+  "Raspberry___healthy": {
+    "disease": {"en": "Healthy raspberry leaf", "ur": "صحت مند رسبری کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue routine monitoring.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ معمول کی نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Prune old canes after fruiting, keep plants spaced for airflow, and use mulch to reduce soil splash.",
+      "ur": "پھل آنے کے بعد پرانی شاخیں کاٹیں، ہوا کے لیے پودوں میں فاصلہ رکھیں، اور مٹی کے چھینٹوں سے بچاؤ کے لیے ملچ کریں۔"
+    }
+  },
+  "Soybean___healthy": {
+    "disease": {"en": "Healthy soybean leaf", "ur": "صحت مند سویابین کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue field scouting.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ کھیت کی نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Use certified seed, rotate crops, and maintain balanced soil nutrition.",
+      "ur": "تصدیق شدہ بیج استعمال کریں، فصل کی گردش کریں، اور مٹی میں متوازن غذائی اجزا برقرار رکھیں۔"
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "disease": {"en": "Squash powdery mildew", "ur": "کدو کی پاؤڈری ملڈیو"},
+    "treatment": {
+      "en": "At the first sign of white powder, apply sulphur, potassium bicarbonate or a registered fungicide, as directed on the label. Remove heavily infected leaves.",
+      "ur": "سفید پاؤڈر کی پہلی علامت پر لیبل کے مطابق سلفر، پوٹاشیم بائی کاربونیٹ یا رجسٹرڈ فنگسائیڈ استعمال کریں۔ بری طرح متاثرہ پتے ہٹا دیں۔"
+    },
+    "prevention": {
+      "en": "Plant resistant varieties, space plants for airflow, and water at the base rather than on the leaves.",
+      "ur": "مزاحم اقسام لگائیں، ہوا کے لیے پودوں میں فاصلہ رکھیں، اور پتوں کی بجائے جڑ کے قریب پانی دیں۔"
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "disease": {"en": "Strawberry leaf scorch", "ur": "اسٹرابیری کا لیف اسکارچ"},
+    "treatment": {
+      "en": "Remove and destroy infected leaves. If the disease keeps spreading, apply a registered fungicide as directed on the label.",
+      "ur": "متاثرہ پتے ہٹا کر تلف کریں۔ بیماری پھیلتی رہے تو لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Use certified disease-free plants, avoid overhead watering, and renew beds regularly.",
+      "ur": "تصدیق شدہ بیماری سے پاک پودے استعمال کریں، اوپر سے پانی دینے سے گریز کریں، اور کیاریاں وقتاً فوقتاً تبدیل کریں۔"
+    }
+  },
+  "Strawberry___healthy": {
+    "disease": {"en": "Healthy strawberry leaf", "ur": "صحت مند اسٹرابیری کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue monitoring.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Use mulch, water at the base, and keep beds free of weeds.",
+      "ur": "ملچ کریں، جڑ کے قریب پانی دیں، اور کیاریاں جڑی بوٹیوں سے پاک رکھیں۔"
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "disease": {"en": "Tomato bacterial spot", "ur": "ٹماٹر کا بیکٹیریل اسپاٹ"},
+    "treatment": {
+      "en": "At the first sign of spots, apply a copper-based bactericide as directed on the label, and repeat during wet weather. Remove and destroy badly infected leaves and plants.",
+      "ur": "پہلا دھبہ نظر آتے ہی لیبل کے مطابق کاپر بیکٹیریسائیڈ استعمال کریں اور گیلے موسم میں دہرائیں۔ بری طرح متاثرہ پتے اور پودے ہٹا کر تلف کریں۔"
+    },
+    "prevention": {
+      "en": "Use certified disease-free seed, avoid overhead watering, and rotate crops.",
+      "ur": "تصدیق شدہ بیماری سے پاک بیج استعمال کریں، اوپر سے پانی دینے سے گریز کریں، اور فصل کی گردش کریں۔"
+    }
+  },
+  "Tomato___Early_blight": {
+    "disease": {"en": "Tomato early blight", "ur": "ٹماٹر کا ابتدائی جھلساؤ"},
+    "treatment": {
+      "en": "Remove affected lower leaves and destroy them. Water at the base of the plant, not on the leaves. Apply a registered fungicide, such as a copper or mancozeb product, as directed on the label.",
+      "ur": "متاثرہ نچلے پتے توڑ کر تلف کریں۔ پانی پودے کی جڑ میں دیں، پتوں پر نہیں۔ لیبل کے مطابق کاپر یا مینکوزیب جیسا رجسٹرڈ فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Use disease-free seed, keep proper spacing for airflow, mulch to reduce soil splash, and practise crop rotation.",
+      "ur": "بیماری سے پاک بیج استعمال کریں، ہوا کی آمد کے لیے فاصلہ رکھیں، مٹی کے چھینٹوں سے بچاؤ کے لیے ملچ کریں، اور فصل کی گردش اپنائیں۔"
+    }
+  },
+  "Tomato___Late_blight": {
+    "disease": {"en": "Tomato late blight", "ur": "ٹماٹر کا لیٹ بلائٹ"},
+    "treatment": {
+      "en": "Remove and destroy infected plants quickly, and do not add them to compost. When blight is present in the area, apply a protective fungicide as directed on the label, and repeat during wet weather.",
+      "ur": "متاثرہ پودے فوراً اکھاڑ کر تلف کریں اور کھاد کے گڑھے میں نہ ڈالیں۔ علاقے میں بیماری ہو تو لیبل کے مطابق حفاظتی فنگسائیڈ استعمال کریں اور گیلے موسم میں دہرائیں۔"
+    },
+    "prevention": {
+      "en": "Choose resistant varieties, avoid overhead watering, and keep good airflow between plants.",
+      "ur": "مزاحم اقسام منتخب کریں، اوپر سے پانی دینے سے گریز کریں، اور پودوں کے درمیان ہوا کی آمد یقینی بنائیں۔"
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "disease": {"en": "Tomato leaf mold", "ur": "ٹماٹر کا لیف مولڈ"},
+    "treatment": {
+      "en": "Improve ventilation and reduce humidity in greenhouses. Remove infected lower leaves. If the disease continues, apply a registered fungicide as directed on the label.",
+      "ur": "گرین ہاؤس میں ہوا کی آمد بہتر کریں اور نمی کم کریں۔ نیچے کے متاثرہ پتے ہٹا دیں۔ بیماری برقرار رہے تو لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں۔"
+    },
+    "prevention": {
+      "en": "Grow resistant varieties, keep leaves dry, and space plants for airflow.",
+      "ur": "مزاحم اقسام اگائیں، پتوں کو خشک رکھیں، اور ہوا کے لیے پودوں میں فاصلہ رکھیں۔"
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "disease": {"en": "Tomato Septoria leaf spot", "ur": "ٹماٹر کا سیپٹوریا لیف اسپاٹ"},
+    "treatment": {
+      "en": "Remove infected lower leaves at the first sign of spots. Apply a registered fungicide, such as a copper or chlorothalonil product, as directed on the label, and repeat at the interval the label gives.",
+      "ur": "دھبے نظر آتے ہی نیچے کے متاثرہ پتے ہٹا دیں۔ لیبل کے مطابق کاپر یا کلوروتھالونیل جیسا رجسٹرڈ فنگسائیڈ استعمال کریں، اور لیبل پر دیے گئے وقفے سے دہرائیں۔"
+    },
+    "prevention": {
+      "en": "Mulch the soil, water at the base, rotate crops for at least two years, and clear plant debris after harvest.",
+      "ur": "مٹی پر ملچ کریں، جڑ کے قریب پانی دیں، کم از کم دو سال فصل کی گردش کریں، اور کٹائی کے بعد پودوں کی باقیات صاف کریں۔"
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "disease": {"en": "Two-spotted spider mite", "ur": "دو دھبوں والا مکڑی کنا (اسپائڈر مائٹ)"},
+    "treatment": {
+      "en": "Spray plants forcefully with water, especially under the leaves, to dislodge mites. If numbers stay high, apply a miticide labelled for mites on tomato, and rotate products to prevent resistance. Predatory mites can also be used where available.",
+      "ur": "کیڑوں کو ہٹانے کے لیے پتوں کے نیچے سمیت پودوں پر زور دار پانی کا اسپرے کریں۔ تعداد زیادہ رہے تو ٹماٹر پر مائٹس کے لیے رجسٹرڈ مائٹی سائیڈ لیبل کے مطابق استعمال کریں اور مزاحمت سے بچنے کے لیے دوائیں بدلتے رہیں۔ دستیاب ہو تو شکاری مائٹس بھی استعمال ہو سکتے ہیں۔"
+    },
+    "prevention": {
+      "en": "Check the undersides of leaves weekly, keep plants well watered to reduce stress, and avoid dusty conditions around the crop.",
+      "ur": "ہفتے میں ایک بار پتوں کے نیچے کا معائنہ کریں، پودوں کو مناسب پانی دیں تاکہ دباؤ کم ہو، اور فصل کے ارد گرد گرد سے بچیں۔"
+    }
+  },
+  "Tomato___Target_Spot": {
+    "disease": {"en": "Tomato target spot", "ur": "ٹماٹر کا ٹارگٹ اسپاٹ"},
+    "treatment": {
+      "en": "Remove and destroy infected lower leaves. When spots first appear, apply a registered fungicide as directed on the label, and repeat during wet weather.",
+      "ur": "متاثرہ نچلے پتے ہٹا کر تلف کریں۔ دھبے پہلی بار نظر آنے پر لیبل کے مطابق رجسٹرڈ فنگسائیڈ استعمال کریں اور گیلے موسم میں دہرائیں۔"
+    },
+    "prevention": {
+      "en": "Keep foliage dry, space plants for airflow, and rotate crops.",
+      "ur": "پتوں کو خشک رکھیں، ہوا کے لیے پودوں میں فاصلہ رکھیں، اور فصل کی گردش کریں۔"
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "disease": {"en": "Tomato yellow leaf curl virus", "ur": "ٹماٹر کا یلو لیف کرل وائرس"},
+    "treatment": {
+      "en": "An infected plant cannot be cured. Remove and destroy infected plants early to reduce the source of the virus. Control the whitefly, which spreads the virus, with an insecticide labelled for whitefly, as directed on the label, and rotate products to prevent resistance.",
+      "ur": "متاثرہ پودے کا کوئی علاج نہیں۔ وائرس کا ذریعہ کم کرنے کے لیے متاثرہ پودے جلد ہٹا کر تلف کریں۔ وائرس پھیلانے والی سفید مکھی (وائٹ فلائی) کو لیبل کے مطابق اس کے لیے رجسٹرڈ کیڑے مار دوا سے کنٹرول کریں اور مزاحمت سے بچنے کے لیے دوا بدلتے رہیں۔"
+    },
+    "prevention": {
+      "en": "Plant resistant varieties, use insect-proof nets and yellow sticky traps, and use reflective mulch in the nursery and field.",
+      "ur": "مزاحم اقسام لگائیں، کیڑوں سے بچاؤ کے جال اور پیلے چپکنے والے ٹریپ استعمال کریں، اور نرسری اور کھیت میں عکاس ملچ استعمال کریں۔"
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "disease": {"en": "Tomato mosaic virus", "ur": "ٹماٹر کا موزیک وائرس"},
+    "treatment": {
+      "en": "An infected plant cannot be cured with chemicals, and fungicides and insecticides do not treat this virus. Remove and destroy infected plants. Disinfect hands, tools and stakes after handling plants, because the virus spreads by contact.",
+      "ur": "متاثرہ پودے کا کسی کیمیائی دوا سے علاج نہیں ہوتا، اور فنگسائیڈ یا کیڑے مار دوائیں اس وائرس کا علاج نہیں کرتیں۔ متاثرہ پودے ہٹا کر تلف کریں۔ پودوں کو چھونے کے بعد ہاتھ، آلات اور سہارے جراثیم کش محلول سے صاف کریں، کیونکہ یہ وائرس چھونے سے پھیلتا ہے۔"
+    },
+    "prevention": {
+      "en": "Use certified virus-free seed, grow resistant varieties, and avoid smoking near plants, since tobacco can carry the virus.",
+      "ur": "تصدیق شدہ وائرس سے پاک بیج استعمال کریں، مزاحم اقسام اگائیں، اور پودوں کے قریب تمباکو نوشی سے گریز کریں، کیونکہ تمباکو سے بھی وائرس منتقل ہو سکتا ہے۔"
+    }
+  },
+  "Tomato___healthy": {
+    "disease": {"en": "Healthy tomato leaf", "ur": "صحت مند ٹماٹر کا پتا"},
+    "treatment": {
+      "en": "No treatment is needed. Continue regular monitoring, especially of the lower leaves.",
+      "ur": "کسی علاج کی ضرورت نہیں۔ خاص طور پر نیچے کے پتوں کی باقاعدہ نگرانی جاری رکھیں۔"
+    },
+    "prevention": {
+      "en": "Use disease-free seed, water at the base, mulch, and keep proper spacing for airflow.",
+      "ur": "بیماری سے پاک بیج استعمال کریں، جڑ کے قریب پانی دیں، ملچ کریں، اور ہوا کی آمد کے لیے مناسب فاصلہ رکھیں۔"
+    }
+  }
+}

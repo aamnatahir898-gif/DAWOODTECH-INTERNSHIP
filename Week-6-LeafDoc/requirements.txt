@@ -1,0 +1,8 @@
+streamlit
+torch
+torchvision
+timm
+grad-cam
+pillow
+numpy
+pytorch
